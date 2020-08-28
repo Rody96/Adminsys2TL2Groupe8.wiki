@@ -1,0 +1,4 @@
+## Conclusion personnelle
+Projet assez intéressant, étant la continuité de ce que nous avions vu au premier quadrimestre + de nouveaux services. On parcourt ici tous les services qu'une entreprise peut avoir au sein de son infrastructure. Il a été toutefois difficile pour moi de suivre avec les membres de mon groupe qui m'ont laissé tomber et mes lacunes que j'ai dû rattraper en plus d'autres cours et projets.  
+C'est un projet que j'aurais vraiment voulu faire en groupe pour qu'on puisse développer des idées ensemble au niveau de l'infrastructure à choisir, les technologies à choisir et surtout s'enrichir mutuellement.  
+J'en ressort quand même avec de bonnes leçons et j'espère à l'avenir utiliser ce que j'ai appris durant ce projet.
