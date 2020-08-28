@@ -13,6 +13,7 @@ Il s'agit ici d'une configuration pour un SOA Externe
 - N'oubliez à la fin de relancer bind: **service named restart**
 ## Maintenance
 ## Troubleshooting
+- - sudo lsof -i:53 pour vérifier si d'autres processus utilisent le port 53
 - L'outil **Dig**
 - named-checkconf pour les fichiers bind9 de configurations: ex: **named-checkconf named.conf.local**
 - named-checkzone pour le fichier de zone: **mugisha.ephec-ti.be /etc/bind/db.mugisha.ephec-ti.be**
