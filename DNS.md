@@ -17,7 +17,7 @@ Il s'agit ici d'une configuration pour un SOA Externe
 ## Validation
 Avec le service bind9 lancé dans le container, utiliser l'outil **dig**
 ## Troubleshooting
-- sudo lsof -i:53 pour vérifier si d'autres processus utilisent le port 53
+- **sudo lsof -i:53** pour vérifier si d'autres processus utilisent le port 53
 - named-checkconf pour les fichiers bind9 de configurations: ex: **named-checkconf named.conf.local**
 - named-checkzone pour le fichier de zone: **mugisha.ephec-ti.be /etc/bind/db.mugisha.ephec-ti.be**
 - Dans le container pour vérifier que le service named a démarré et afficher les éventuelles erreurs qu'il retourne: **named -g** 
