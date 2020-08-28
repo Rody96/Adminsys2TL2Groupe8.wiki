@@ -11,7 +11,6 @@ Il s'agit ici d'une configuration pour un SOA Externe
 **docker exec -it <nom_de_container> bash**
 - Puis dans /etc/bind/ vous retrouverez tous les fichiers de configuration ainsi que le fichier de zone **db.mugisha.ephec-ti.be** pour effectuer vos modifications.
 - N'oubliez à la fin de relancer bind: **service named restart**
-## Maintenance
 ## Troubleshooting
 - sudo lsof -i:53 pour vérifier si d'autres processus utilisent le port 53
 - L'outil **Dig**
