@@ -7,3 +7,5 @@
 ## Configuration
 
 ## Maintenance
+Il est possible de cloner le projet Github 
+## Troubleshooting
