@@ -11,6 +11,7 @@ Il s'agit ici d'une configuration pour un SOA Externe
 **docker exec -it <nom_de_container> bash**
 - Puis dans /etc/bind/ vous retrouverez tous les fichiers de configuration ainsi que le fichier de zone **db.mugisha.ephec-ti.be** pour effectuer vos modifications.
 - N'oubliez à la fin de relancer bind: **service named restart**
+## Maintenance
 ## Troubleshooting
 - L'outil **Dig**
 - named-checkconf pour les fichiers bind9 de configurations: ex: **named-checkconf named.conf.local**
